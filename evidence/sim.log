@@ -1,0 +1,9 @@
+case=normal load_ratio=0.5 votes=[10, 10, 10] final_state=fee=10 load_factor=1.00 median_vote=10 bounded_vote=10 case_sha256=1336d5217ddec719bdad12121a522be4b2c0c0a6be66d27c5b6ba06763dbffa9
+case=congestion load_ratio=3.0 votes=[10, 20, 30] final_state=fee=90 load_factor=9.00 median_vote=20 bounded_vote=20 case_sha256=6aa638ce3acc4b8630a01724a9e86e1c77ee76128e9d15a60695bc3680ee33e5
+case=median-vote load_ratio=1.0 votes=[10, 12, 1000] final_state=fee=10 load_factor=1.00 median_vote=12 bounded_vote=12 case_sha256=983787a75a28976348c0b3919e5458ffc316388e9bac764529c196b1b3ecf0b5
+case=fee-cap load_ratio=20.0 votes=[10, 10, 10] final_state=fee=1000 load_factor=100.00 median_vote=10 bounded_vote=10 case_sha256=5185a438b3018d24c1ca7d0448c6538ecd43a590b00209b4e63aafc6a296b6f5
+result case=congestion final=fee=90 load_factor=9.00 median_vote=20 bounded_vote=20 expected=fee=90 load_factor=9.00 median_vote=20 bounded_vote=20
+result case=fee-cap final=fee=1000 load_factor=100.00 median_vote=10 bounded_vote=10 expected=fee=1000 load_factor=100.00 median_vote=10 bounded_vote=10
+result case=median-vote final=fee=10 load_factor=1.00 median_vote=12 bounded_vote=12 expected=fee=10 load_factor=1.00 median_vote=12 bounded_vote=12
+result case=normal final=fee=10 load_factor=1.00 median_vote=10 bounded_vote=10 expected=fee=10 load_factor=1.00 median_vote=10 bounded_vote=10
+simulator=PASS
